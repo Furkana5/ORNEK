@@ -1,0 +1,147 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.left-panel {
+  width: 50%;
+  background: #131212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-panel .card {
+  background: #131212;
+  padding: 40px;
+  border: 1px solid #131212;
+  max-width: 400px;
+}
+
+.left-panel h3 {
+  color: #eee8e8;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.left-panel h1 {
+  color: #eee8e8;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.left-panel p {
+  margin-bottom: 20px;
+}
+
+.blue {
+  background: #007bff;
+  color: #eee8e8;
+  border-radius: 50%;
+  padding: 5px 12px;
+  font-weight: bold;
+}
+
+.yellow {
+  background: #ffcc00;
+  color: #131212;
+  border-radius: 50%;
+  padding: 5px 12px;
+  font-weight: bold;
+}
+
+.register-btn {
+  background: #ffcc00;
+  color: #131212;
+  padding: 12px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.right-panel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 350px;
+  text-align: center;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+.google-btn, .toa-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #eee8e8;
+  background: #eee8e8;
+  cursor: pointer;
+}
+
+.divider {
+  margin: 20px 0;
+  color: #777;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input {
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #eee8e8;
+  border-radius: 5px;
+}
+
+.forgot {
+  font-size: 13px;
+  color: #0066ff;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.submit-btn {
+  background: #4a90e2;
+  color: #eee8e8;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup {
+  margin: 20px 0;
+}
+
+.optimize {
+  color: #0066ff;
+  font-size: 14px;
+}
